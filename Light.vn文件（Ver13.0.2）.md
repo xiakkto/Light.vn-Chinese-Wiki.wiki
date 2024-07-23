@@ -183,4 +183,52 @@
     - “false”：启动时以正常大小显示窗口。
 
 # Commands.xml
+- 记录脚本描述的转换和消息中插入的文本等的文件。
+- 在Ver6.2.0之前分为“Commands_jp.xml”和“Commands_en.xml”，在Ver7.0.0中合并为“Commands.xml”。
 ## DisplayStrings
+- `<display name="Msg_endGame" custom="やめちゃうの？" />`
+- 设置消息脚本中代入“"{{vn_msg_str}}"”的消息，这些消息与特定操作相关。
+- 如果需要更改，请修改“custom=”之后的文本。
+- **Msg_endGame**
+  - 询问是否结束时显示的消息。
+- **Msg_saveOverwrite**
+  - 询问是否覆盖保存时显示的消息。
+- **Msg_saveDelete**
+  - 询问是否删除存档数据时显示的消息。
+- **Msg_loadConfirm**
+  - 询问是否加载时显示的消息。
+
+## Keywords
+- `<type name="bgm" custom="背景音" />`
+- `<type name="bgm" custom="びーじーえむ" />`
+- `<option name="nodirectpass" custom="一般進入防止" />`
+- 可以更改用于命令名和设置项目的单词。
+- 如果需要更改，请修改“custom=”之后的文本。
+- 例如，上述例子中的第二个，如果要应用传统的命令“背景音”，则作为命令名描述时应使用“びーじーえむ”而不是“背景音”。
+
+## Commands 
+- 记录显示在编辑器命令目录中的命令信息。
+- 基本上不需要更改。
+
+# Strings_editor.xml
+- 这是与编辑器内各类按钮输入操作相关的文件。
+- 在Ver6.2.0之前分为“Strings(Editor)_jp.xml”和“Strings(Editor)_en.xml”，在Ver7.0.0中合并为“Strings_editor.xml”。
+- 除了“command divider”项目外，其他项目用于编辑器的UI文本等，基本上不需要更改。
+
+## command divider
+- `<EString nkey="InsCmdBG" wpfControl="">`
+- `<val lang="jap">背景</val>`
+- `</EString>`
+- `<EString nkey="InsCmdBG_ScriptCmd" wpfControl="">`
+-  `<val lang="jap">~背景 bg {0}</val>`
+- `</EString>`
+- 可以更改快捷按钮的默认命令描述。
+- 可以更改个体名、图层值等，因此更改频繁使用的命令描述是很方便的。
+- 不过，“[0]”“[1]”等会在选择快捷按钮后自动插入素材文件名和坐标等，不建议删除或更改这些内容。
+
+# Syntax_core.xshd・Syntax_lua.xshd
+- 这些是与编辑器中描述的高亮和颜色分级相关的文件。
+- 在Ver6.2.0之前分为“Syntax_jp.xshd”和“Syntax_en.xshd”，在Ver7.0.0中合并为“Syntax_core.xshd”，并增加了用于Lua脚本的“Syntax_lua.xshd”。
+- 如果需要高亮显示，请在“fontWeight=”之后写入“"bold"”。
+- 如果需要更改颜色，请在“foreground=”之后写入颜色的英文名称。
+- 基本上不需要更改。
