@@ -9,5 +9,178 @@
 - 来设置各种操作。
 
 # settings.xml 
-
+- 文件“settings.xml”记录了编辑器和引擎的各种操作设置。
+- 某些项目在作品输出时会作为初始值设置，所以在输出作品前请确认这些设置。
 ## Settings
+- 编辑器和引擎的通用设置项目。
+- **Width**
+  - 水平方向的分辨率。
+- **Height**
+  - 垂直方向的分辨率。
+- **NovelTitle**
+  - 作品名称。
+- **InitialScript**
+  - 引擎启动后首先读取的脚本。
+- **MsgboxScript**
+  - 显示对话框等时读取的消息脚本。
+- **ApplicationSize**
+  - 以前使用过的项目，Ver6.0.0后已不再使用。
+- **UseCompressedRes**
+  - 以前使用过的项目，Ver6.0.0后已不再使用。
+- **EditorStringFile**
+  - 与编辑器内各类按钮输入操作相关的文件。
+- **CommandFile**
+  - 记录脚本描述的转换和消息中插入的文本等的文件。
+- **SyntaxFile**
+  - 与编辑器中描述的高亮和颜色分级相关的文件。
+- **disableDebugLog**
+  - 是否记录调试日志到文件“debug.txt”。
+  - “False”记录日志，“True”不创建“debug.txt”文件，也不记录调试日志。
+- **Icon**
+  - 作品的图标图像文件。
+- **sysProjectFolder**
+  - 作品的项目文件夹名称。
+- **sysMemoryManagementType**
+  - 决定内存管理的操作。
+    - “0”：通过命令“释放未使用的素材”进行内存管理。
+    - “1”：即使应用命令“释放未使用的素材”也不进行内存管理。
+    - 2”：自动进行内存管理。
+- **writeDirectoryType**
+  - 选择数据保存位置。
+    - “0”：在作品文件夹内。
+    - “1”：在电脑内的可写文件夹中。
+- **displayFPS**
+  - Light.exe启动时，切换是否在窗口顶部显示绘制和更新的FPS。
+  - “True”显示FPS。
+  - “False”不显示FPS。
+- **lang**
+  - 选择使用的语言。
+    - jap（日文）
+    - eng（英文）
+    - zh_cn（简体中文）
+  - 选择英语时，不识别日语命令名。
+- **logDuringSkip**
+  - 选择在跳过（Skip）模式中是否记录调试日志。
+    - “True”在跳过模式中也记录。
+    - “False”不记录跳过模式中的日志。
+- **AppUserResizePolicy**
+  - Ver13.0.2时为实验功能。
+- **AppBorderless**
+  - Ver13.0.2时无效，删除也无影响。
+- **WindowSizeAdjustable**
+  - 选择是否允许任意调整窗口大小。
+    - “True”允许任意调整。
+    - “False”只能更改为命令“屏幕”提供的尺寸。
+- **WindowBorderless**
+  - 选择是否使用无边框窗口。
+    - “True”使用无边框窗口。
+    - “False”使用普通窗口。
+- **copy_dialogue_to_clipboard**
+  - 选择是否将文本窗口或命令“文本”显示的文字复制到剪贴板。
+    - “True”复制文字到剪贴板。
+    - “False”不复制文字到剪贴板。
+- **disallowOpen**
+  - 选择是否禁用命令“打开”。
+    - “True”禁用命令“打开”。
+    - “False”不禁用命令“打开”。在浏览器输出的作品中，为避免在外部发布网站上运行时出现问题，输出时设置为“true”。
+- **disallowPopup**
+  - 选择是否禁用错误显示。
+    - “True”禁用错误显示。
+    - “False”不禁用错误显示。为了避免浏览器输出的作品中由于错误显示导致的玩家离开，输出时设置为“true”。
+
+## GameSettings
+- **vn_sysTextSpeed**
+  - 正常进程中，每个字符显示的时间。单位为毫秒。
+- **vn_sysBgmVolume**
+  - BGM的音量。单位为百分比。实际音量为“默认音量 × 主音量（%） × BGM音量（%）”
+- **vn_sysAutoSpeed**
+  - 自动进程中，每个字符显示的时间。单位为毫秒。
+- **vn_sysAutoWait**
+  - 自动进程中，文本显示或语音播放完成后等待的时间。单位为毫秒。
+- **vn_sysSfxVolume**
+  - 音效的音量。单位为百分比。实际音量为“默认音量 × 主音量（%） × 音效音量（%）”。
+- **vn_sysMasterVolume**
+  - 主音量。单位为百分比。
+- **vn_sysVoiceVolume**
+  - 语音的音量。单位为百分比。实际音量为“默认音量 × 主音量（%） × 语音音量（%）”。
+- **vn_sysTextSkipMethod**
+  - 命令“文本进度”设置的值。
+- **vn_sysWindowMode**
+  - 命令“画面”设置的值。
+- **vn_sysVoicePlayType**
+  - 命令“语音播放类型”设置的值。
+- **vn_win_width**
+  - 水平方向的窗口大小。
+- **vn_win_height**
+  - 垂直方向的窗口大小。
+- **vn_sysSfxVolumeOn**
+  - 切换音效静音的变量。值为布尔值。
+- **vn_sysMasterVolumeOn**
+  - 切换主音量静音的变量。值为布尔值。
+- **vn_sysBgmVolumeOn**
+  - 切换BGM静音的变量。值为布尔值。
+- **vn_sysVoiceVolumeOn**
+  - 切换语音静音的变量。值为布尔值。
+- **vn_sysTextSkipOn**
+  - 切换高速进程静音的变量。值为布尔值。
+- **vn_sysTextReadVersion**
+  - 表示文字进程形式。“0”是排他适用，“1”是同时允许。
+- **vn_sysTextAutoOn**
+  - 切换自动进程静音的变量。值为布尔值。
+- **vn_sysTextNormalForce**
+  - 切换强制正常进程的变量。值为布尔值。
+
+# settings_dev.xml 
+## EditorSettings
+- 编辑器内的设置项目。
+- **ScriptList**
+  - 显示在编辑器脚本标签中的脚本。
+- **FitProportion**
+  - 设置预览区域的大小。因为是以比例指定，“1”是默认大小。
+- **EditorAnimationTweens**
+  - 以前使用过的项目，Ver6.0.0后已不再使用。
+- **DistributeDestDir**
+  - 默认的输出文件夹。
+- **EditorMusicPlay**
+  - 决定在编辑器中编辑脚本时是否播放BGM。
+    - “True”：在编辑模式下，播放光标行加载时将播放的BGM。
+    - “False”：在编辑模式下不播放BGM。
+- **EditorBoundingBoxDisplay**
+  - 决定是否显示素材的边界线和布局基准线。
+    - “True”：显示素材的边界线和布局基准线。
+    - “False”：不显示素材的边界线和布局基准线。
+- **RealtimePreview**
+  - 决定是否应用实时预览功能。
+    - “True”：应用实时预览功能。
+    - “False”：不应用实时预览功能。
+- **ScriptWordwrap**
+  - 设置脚本区域是否应用自动换行。
+    - “True”：应用自动换行。
+    - “False”：不应用自动换行。
+- **DisplayAxes**
+  - 选择是否显示坐标系。
+    - “true”：显示坐标系。
+    - “false”：不显示坐标系。
+- **Font**
+  - 指定编辑器使用的字体。
+- **FontSize**
+  - 指定编辑器的字体大小。
+- **ViewMask**
+  - 选择是否可视化遮罩。
+    - “true”：可视化遮罩。
+    - “false”：不可视化遮罩。
+- **ViewWaitIcon**
+  - 选择是否在实时预览中显示文字窗口的等待图标。
+    - “true”：在实时预览中显示文字窗口的等待图标。
+    - “false”：在实时预览中不显示文字窗口的等待图标。
+- **MaximizedPreviewSize.x**
+  - 指定窗口最大化时预览区域的水平方向大小。
+- **MaximizedPreviewSize.y**
+  - 指定窗口最大化时预览区域的垂直方向大小。
+- **StartMaximized**
+  - 选择编辑器启动时是否最大化窗口。
+    - “true”：启动时最大化窗口。
+    - “false”：启动时以正常大小显示窗口。
+
+# Commands.xml
+## DisplayStrings
