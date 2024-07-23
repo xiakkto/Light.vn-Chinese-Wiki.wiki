@@ -1,1 +1,7 @@
-Welcome to the Light.vn-Chinese-Wiki wiki!
+欢迎来到Light.vn的非官方简体中文wiki！
+
+默认情况下：
+
+语法：[必填] <选填>
+
+r:图层
