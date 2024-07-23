@@ -1,6 +1,4 @@
 # 欢迎来到Light.vn的非官方简体中文wiki！
-- 本wiki仅适用于创作者所查看
-- 本wiki仅用于翻阅命令等开发信息，其余请查阅[官方wiki](https://wikiwiki.jp/lightvn/command)
 
 ## wiki使用信息
 - []：必填参数。
