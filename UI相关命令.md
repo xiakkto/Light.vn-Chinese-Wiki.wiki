@@ -3,9 +3,12 @@
 - [按钮文字（btnText）](#按钮文字btnText)
 - [按钮组（setButtonGroup）](#按钮组setButtonGroup)
 - [触摸区域（touchArea）](#触摸区域touchArea)
-- []()
-- []()
-- []()
+- [屏幕触摸区域（）](#屏幕触摸区域)
+- [（）](#)
+- [（）](#)
+- [（）](#)
+- [（）](#)
+- [（）](#)
 ***
 
 # 光源模式（lightMode）
